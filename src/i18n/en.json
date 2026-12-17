@@ -1,0 +1,203 @@
+{
+  "app": {
+    "name": "Clinic Billing",
+    "language": "Language",
+    "english": "English"
+  },
+  "nav": {
+    "label": "Screens",
+    "bills": "Bills",
+    "rules": "Billing rules"
+  },
+  "common": {
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "dismiss": "Dismiss"
+  },
+  "errors": {
+    "NETWORK": "Could not save. Nothing was changed.",
+    "DUPLICATE": "This is already being saved. Please wait a moment.",
+    "ALREADY_DECIDED": "This bill was already approved or rejected.",
+    "NOT_FOUND": "This item no longer exists.",
+    "INVALID": "This change was not accepted. Please check the values.",
+    "UNKNOWN": "Something went wrong."
+  },
+  "bills": {
+    "title": "Today's bills",
+    "loading": "Loading today's bills…",
+    "loadErrorTitle": "Could not load today's bills",
+    "loadErrorBody": "Nothing has been changed. Please try again.",
+    "emptyTitle": "No bills to review today",
+    "emptyBody": "Bills the AI prepares for today will show up here.",
+    "allDoneTitle": "All bills are reviewed",
+    "allDoneBody": "Every bill for today is approved or rejected.",
+    "noneReviewed": "No bills have been reviewed yet.",
+    "tabs": "Show",
+    "pending": "To review",
+    "decided": "Reviewed",
+    "search": "Search patient or bill ID",
+    "noResults": "No matching bills",
+    "back": "All bills",
+    "progress": "{{done}} of {{total}} reviewed",
+    "failed": "Save failed"
+  },
+  "filter": {
+    "label": "Filter by warnings",
+    "all": "All",
+    "flagged": "Flagged",
+    "unflagged": "Unflagged"
+  },
+  "bill": {
+    "age_one": "{{count}} year",
+    "age_other": "{{count}} years",
+    "noPhone": "No phone number",
+    "visit": {
+      "new": "New visit",
+      "follow_up": "Follow-up"
+    },
+    "previousVisit_one": "last visit {{count}} day ago",
+    "previousVisit_other": "last visit {{count}} days ago",
+    "payment": {
+      "cash": "Cash",
+      "upi": "UPI",
+      "card": "Card"
+    },
+    "status": {
+      "pending": "To review",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "rejectReason": "Reason: {{reason}}",
+    "aiSure": "AI confidence {{percent}}",
+    "ruleUsed": "Rule used: {{text}}",
+    "ruleFallback": "Rule {{id}}",
+    "reviewRule": "Review rule",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "total": "Total",
+    "description": "Item",
+    "quantity": "Qty",
+    "unitPrice": "Unit price",
+    "approve": "Approve",
+    "approving": "Approving…",
+    "reject": "Reject bill",
+    "rejecting": "Rejecting…",
+    "edit": "Edit bill",
+    "saving": "Saving…",
+    "select": "Select bill {{id}} for {{name}}",
+    "details": "Bill details",
+    "amount": "Amount",
+    "review": "AI review",
+    "noWarnings": "No warnings. Check the charges as usual."
+  },
+  "flags": {
+    "high_amount": "High amount",
+    "possible_duplicate": "Possible duplicate",
+    "low_confidence": "AI was unsure",
+    "suggested_rule_used": "Uses an unconfirmed rule",
+    "missing_info": "Missing information"
+  },
+  "flagHelp": {
+    "high_amount": "The total is unusually high for this kind of visit. Check each charge.",
+    "possible_duplicate": "This patient has another bill today. Compare them before approving.",
+    "low_confidence": "The AI was unsure. Read its note and check the charges it mentions.",
+    "suggested_rule_used": "A charge uses a rule you have not confirmed. Check it, or confirm the rule.",
+    "missing_info": "Something needed for this bill is missing. Check the patient details.",
+    "ruleConfirmed": "The rule was confirmed after this bill was prepared. Check the charge still looks right.",
+    "ruleRemoved": "A rule used here has since been removed. Check the charge and edit it if needed."
+  },
+  "ruleStatus": {
+    "suggested": "Not confirmed",
+    "confirmed": "Confirmed",
+    "removed": "Removed"
+  },
+  "compare": {
+    "title_one": "Other bill for this patient today",
+    "title_other": "Other bills for this patient today",
+    "thisBill": "this bill",
+    "doctor": "Doctor",
+    "items": "Items",
+    "status": "Status",
+    "match": "Same doctor, items and total. This is likely a duplicate.",
+    "open": "Open {{id}}"
+  },
+  "bulk": {
+    "selectSafe": "Select unflagged ({{count}})",
+    "clear": "Clear",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "approveSelected": "Approve selected",
+    "confirmTitle_one": "Approve {{count}} bill?",
+    "confirmTitle_other": "Approve {{count}} bills?",
+    "confirmBody": "{{total}} in total. Approval is final.",
+    "confirmButton_one": "Approve {{count}} bill",
+    "confirmButton_other": "Approve {{count}} bills",
+    "progress_one": "Approving {{count}} bill…",
+    "progress_other": "Approving {{count}} bills…",
+    "allOk_one": "{{count}} bill approved.",
+    "allOk_other": "All {{count}} bills approved.",
+    "partial": "{{approved}} of {{total}} approved. {{failed}} could not be saved: {{ids}}",
+    "retry": "Retry failed",
+    "hidden": "{{count}} hidden by search or filter"
+  },
+  "reject": {
+    "title": "Reject bill {{id}}",
+    "reasonLabel": "Reason",
+    "required": "Please give a reason.",
+    "confirm": "Reject bill"
+  },
+  "edit": {
+    "title": "Edit bill {{id}}",
+    "note": "Saving does not approve the bill.",
+    "addLine": "Add item",
+    "removeLine": "Remove item {{n}}",
+    "lineLabel": "Item {{n}}",
+    "save": "Save changes",
+    "errors": {
+      "description": "Enter a description.",
+      "quantity": "Quantity must be a whole number, 1 or more.",
+      "unitPrice": "Price must be whole rupees, 0 or more.",
+      "discount": "Discount must be a whole number between 0 and {{max}}.",
+      "discountWhole": "Discount must be a whole number, 0 or more.",
+      "noLines": "A bill needs at least one item."
+    }
+  },
+  "rules": {
+    "title": "What the AI has learned",
+    "intro": "Rules the AI picked up from corrections to past bills.",
+    "loading": "Loading the learned rules…",
+    "loadErrorTitle": "Could not load the learned rules",
+    "loadErrorBody": "Nothing has been changed. Please try again.",
+    "emptyTitle": "No learned rules yet",
+    "emptyBody": "Rules the AI learns from your corrections will show up here.",
+    "tabsLabel": "Show rules",
+    "tabs": {
+      "all": "All rules",
+      "suggested": "Needs review",
+      "confirmed": "Confirmed"
+    },
+    "none": {
+      "suggested": "No rules need review",
+      "confirmed": "No confirmed rules yet"
+    },
+    "colRule": "Rule",
+    "colConfidence": "AI confidence",
+    "colUsage": "Used on",
+    "colActions": "Actions",
+    "learnedSummary_one": "Learned from {{count}} correction by {{who}}",
+    "learnedSummary_other": "Learned from {{count}} corrections by {{who}}",
+    "evidence": "View evidence",
+    "sourceBills": "Source bills",
+    "period": "Seen",
+    "periodValue": "{{first}} to {{last}}",
+    "bills_one": "{{count}} bill",
+    "bills_other": "{{count}} bills",
+    "confirmedNotice": "Rule confirmed: {{text}}",
+    "confirm": "Confirm",
+    "confirming": "Confirming…",
+    "remove": "Remove",
+    "removing": "Removing…",
+    "removeTitle": "Remove this rule?",
+    "removeBody": "The AI will stop using it. Bills already made with it are not changed."
+  }
+}
